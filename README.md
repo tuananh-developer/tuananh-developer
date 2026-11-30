@@ -23,6 +23,17 @@ My projects range from backend platforms and desktop networking software to Linu
 
 **Current direction:** backend engineering, system design, secure integrations, and practical AI tooling.
 
+## Languages & Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img
+      src="https://skillicons.dev/icons?i=ts,js,nodejs,nestjs,java,spring,python,c,cpp,kotlin,postgres,mysql,angular,react,nextjs,docker,linux,git&perline=9"
+      alt="Languages and tools"
+    />
+  </a>
+</p>
+
 ## Featured Projects
 
 ### 🐧 [Linux MCP Agent Server](https://github.com/tuananh-developer/linux-mcp-agent-server)
@@ -110,6 +121,15 @@ MCP · n8n · LLM API integration
 - Understanding authentication, authorization, and application security beyond the happy path.
 - Building reliable asynchronous workflows and service integrations.
 - Exploring how MCP and AI agents can make developer and system operations more useful.
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=tuananh-developer&theme=radical" alt="GitHub Streak" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=tuananh-developer&layout=compact&theme=radical" alt="Most Used Languages" height="165" />
+</p>
 
 ## Get in Touch
 
