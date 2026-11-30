@@ -124,11 +124,61 @@ MCP · n8n · LLM API integration
 
 ---
 
-## GitHub Stats
+## GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=tuananh-developer&theme=radical" alt="GitHub Streak" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=tuananh-developer&layout=compact&theme=radical" alt="Most Used Languages" height="165" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tuananh-developer&theme=github_dark"
+    alt="GitHub contribution overview"
+    width="100%"
+  />
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tuananh-developer&theme=github_dark"
+        alt="GitHub account statistics"
+        width="100%"
+      />
+    </td>
+    <td width="50%">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tuananh-developer&theme=github_dark&timeZone=Asia%2FHo_Chi_Minh"
+        alt="GitHub contribution activity by time of day in Vietnam time"
+        width="100%"
+      />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tuananh-developer&theme=github_dark"
+        alt="Languages across repositories"
+        width="100%"
+      />
+    </td>
+    <td width="50%">
+      <img
+        src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tuananh-developer&theme=github_dark"
+        alt="Languages by commit activity"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=tuananh-developer&theme=github-dark-blue&hide_border=true&background=0D1117"
+    alt="GitHub contribution streak"
+    width="75%"
+  />
+</p>
+
+<p align="center">
+  <sub>Language cards reflect repository size and commit activity — they are not a measure of skill level. Activity charts are based on GitHub contributions.</sub>
 </p>
 
 ## Get in Touch
