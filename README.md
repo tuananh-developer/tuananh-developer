@@ -47,14 +47,15 @@ A read-only Linux observability server that exposes host information to external
 
 **Tech:** Python · MCP SDK · Keycloak · OAuth 2.0 / OIDC · PostgreSQL · Docker Compose · Caddy · systemd
 
-### 🤖 [AI CRM Automation System](https://github.com/tuananh-developer/crm-automation-backend) · [Frontend](https://github.com/tuananh-developer/crm-automation-frontend)
+### 🤖 AI CRM Automation System
 
 An ongoing team project exploring AI-assisted customer relationship management and workflow automation. The platform covers lead management, AI qualification and scoring, follow-up workflows, customer segmentation, human review, and data-cleaning workflows.
 
-- Backend APIs and business workflows built with **NestJS** and **TypeORM**.
-- **PostgreSQL** for application data and **RabbitMQ** for asynchronous events.
-- **n8n** and LLM integrations for workflow automation.
-- A web application built with **Next.js, React, TypeScript, and TanStack Query**.
+**Repositories:** [⚙️ Backend API — NestJS](https://github.com/tuananh-developer/crm-automation-backend) · [🖥️ Frontend Web — Next.js](https://github.com/tuananh-developer/crm-automation-frontend)
+
+- **Backend:** NestJS modular services, TypeORM, PostgreSQL, RabbitMQ event-driven processing, JWT/RBAC, and API contracts.
+- **Workflow integration:** n8n workflows and LLM-assisted automation, with explicit backend ownership of business rules and validation.
+- **Frontend:** Next.js App Router, React, TypeScript, TanStack Query, and workbenches for leads, qualification, follow-ups, customers, review, and automation.
 
 **Tech:** TypeScript · NestJS · PostgreSQL · TypeORM · RabbitMQ · n8n · Next.js · React
 
